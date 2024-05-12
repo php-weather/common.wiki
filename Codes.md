@@ -20,3 +20,4 @@ _This page is work in progress_
 References:
 
 * https://www.nodc.noaa.gov/archive/arc0021/0002199/1.1/data/0-data/HTML/WMO-CODE/WMO4677.HTM
+* https://weather.com/science/weather-explainers/news/common-weather-terms-used-incorrectly
