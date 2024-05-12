@@ -15,3 +15,8 @@ _This page is work in progress_
 | 85, 86  | Snow showers slight and heavy |
 | 95 | Thunderstorm: Slight or moderate |
 | 96, 99 | Thunderstorm with slight and heavy hail |
+
+
+References:
+
+* https://www.nodc.noaa.gov/archive/arc0021/0002199/1.1/data/0-data/HTML/WMO-CODE/WMO4677.HTM
